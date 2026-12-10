@@ -1,0 +1,22 @@
+onboarding = false
+
+[ui]
+agent_panel_sort = "spaces"
+
+status_indicators = "symbols"
+
+[ui.sound]
+enabled = true
+
+[ui.toast]
+delivery = "herdr"
+
+[theme]
+name = "terminal"
+auto_switch = false
+
+[keys]
+prefix = "ctrl+a"
+switch_workspace = "prefix+shift+1..9"
+previous_agent = "prefix+alt+k"
+next_agent = "prefix+alt+j"
